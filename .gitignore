@@ -35,3 +35,6 @@ data/
 
 # Release archives built for Zenodo (git archive of a version tag)
 dist/
+
+# Research-note drafts (private until submission)
+paper/
